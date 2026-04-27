@@ -191,7 +191,7 @@ class _SmsListScreenState extends State<SmsListScreen> {
               SwitchListTile(
                 title: const Text('Financial Messages Only'),
                 value: _showFinancialOnly,
-                activeColor: theme.primaryColor,
+                activeThumbColor: theme.primaryColor,
                 onChanged: (value) {
                   setDialogState(() {
                     _showFinancialOnly = value;
@@ -208,7 +208,7 @@ class _SmsListScreenState extends State<SmsListScreen> {
                     ),
                     contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
                   ),
-                  value: _selectedType,
+                  initialValue: _selectedType,
                   items: [
                     const DropdownMenuItem(
                       value: null,
@@ -234,7 +234,7 @@ class _SmsListScreenState extends State<SmsListScreen> {
                     ),
                     contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
                   ),
-                  value: _selectedSender,
+                  initialValue: _selectedSender,
                   items: [
                     const DropdownMenuItem(
                       value: null,
@@ -365,8 +365,9 @@ class _SmsListScreenState extends State<SmsListScreen> {
         ],
       ),
       floatingActionButton: _financialTransactions.isNotEmpty
-          ? FloatingActionButton.extended(
+          ? FloatingActionButton.extended (
               onPressed: () {
+                 label: Text("Add");
                 Navigator.of(context).push(
                   MaterialPageRoute(
                     builder: (context) => InsightsScreen(

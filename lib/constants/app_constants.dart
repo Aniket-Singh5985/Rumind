@@ -1,4 +1,4 @@
 class AppConstants {
   static const String appName = 'RuMind';
-  static const String geminiApiKey = 'YOUR_GEMINI_API_KEY';
+  static const String geminiApiKey = 'AIzaSyDBJULt4XrLl6__zAbbNm06Nnr9WthJnzw';
 }

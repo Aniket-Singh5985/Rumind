@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 import '../../constants/app_constants.dart';
 import '../../services/gemini_service.dart';
 import '../../services/sms_service.dart';
